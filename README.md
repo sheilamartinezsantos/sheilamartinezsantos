@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**sheilamartinezsantos/sheilamartinezsantos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sheila Martinez 👋
 
-Here are some ideas to get you started:
+### Computer Science Graduate | M.S. Candidate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🎓 Bachelor's degree in Computer Science
+- 📚 Pursuing a Master's in Computer Science at Texas Southern University
+- 💻 Interested in Software Development, Web Development, and Databases
+- 📍 Based in Houston, Texas
+- 🌎 Bilingual in English and Spanish
+
+## Technical Skills
+- **Programming:** Python, C++, Java, JavaScript
+- **Web Development:** HTML, CSS, Responsive Design
+- **Databases:** SQL, Supabase
+- **Tools:** VS Code, GitHub, Google Colab, Streamlit
+
+## Featured Projects
+- Eagle Body Shop — Business Website
+- Passion Church USA — Website Development
+- Community Registration & Management System
+
+## Career Goals
+Seeking full-time opportunities in the technology industry to apply my knowledge, develop innovative solutions, and continue growing professionally.
